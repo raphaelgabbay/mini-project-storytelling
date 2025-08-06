@@ -1,0 +1,17 @@
+{
+  "name": "@storytelling/types",
+  "version": "1.0.0",
+  "description": "Shared types for storytelling platform",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["types", "typescript", "storytelling"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+} 
